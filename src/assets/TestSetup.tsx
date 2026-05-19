@@ -1,5 +1,5 @@
 import React,{useEffect, useState} from 'react';
-import { Form,Divider,Button,Row,Col,InputNumber,Input,Switch,Collapse,Popover,Descriptions,Progress,Spin } from 'antd';
+import { Form,Divider,Button,Row,Col,InputNumber,Input,Switch,Collapse,Popover,Descriptions,Progress } from 'antd';
 import ScanControls from './PlaneForm'; 
 
 
@@ -20,7 +20,7 @@ const Setup:React.FC = () => {
         mlia: null,
         stage: null
     });
-    const [sleeptime,setSleeptime]= useState(1);
+    const [sleeptime, ]= useState(1);
     const [testing, setTesting] = useState(false);
     const [finished, setFinished] = useState(false);
     const [startTime, setStartTime] = useState(null);

@@ -1,4 +1,4 @@
-import React, { useState,useEffect, } from 'react';
+import { useState,useEffect, } from 'react';
 import { Input, Button, Row, Card, message,Spin,Descriptions,Progress,InputNumber, Divider } from 'antd';
 
 type ScanStatus = {
@@ -15,8 +15,13 @@ type ScanArea = {
     Z_Area_Step?: number;
 
 };
+type ScanControlsProps = {
+  testing: boolean;
+  finished: boolean;
+  sleeptime: number;
+};
 
-const ScanControls = ({ testing, finished,sleeptime }) => {
+const ScanControls = ({ testing, sleeptime }: ScanControlsProps) => {
     const [messageApi, contextHolder] = message.useMessage();
     const [iframeKey, setIframeKey] = useState(0);
     const [xStep, setXStep] = useState(10);
